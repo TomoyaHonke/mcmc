@@ -1,0 +1,14 @@
+# Heavy generated outputs
+chains/*
+figures/*
+
+# Keep output directories visible in the repository
+!chains/.gitkeep
+!figures/.gitkeep
+
+# Runtime/cache files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+nohup.out
+*.log
